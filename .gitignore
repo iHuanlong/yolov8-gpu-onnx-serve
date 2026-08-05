@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Model files (download from Ultralytics, too large for git)
+*.pt
+*.onnx
+
+# TensorRT Engine (platform-specific, needs rebuild on target machine)
+*.engine
+*.engine.old
+*.trt
+
+# Environment & IDE
+.env
+.venv/
+.vscode/
+.idea/
+
+# Temp & personal files
+_tmp_*
+4GB
+qd.md
+
+# Debug / diagnostic tools (keep locally, exclude from repo)
+check_engine.py
+debug_inference.py
+check_docker.bat
+
+# User-specific scripts
+run_server.bat
+run_benchmark.bat
